@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Gallery - Baba Falbous Christopher</title>
+    <meta name="description" content="View photos and media coverage of Baba Falbous Christopher, MPA Punjab. Official media gallery showcasing political events and community work.">
+    <meta name="keywords" content="Baba Falbous Christopher Photos, MPA Punjab Gallery, Political Events, Community Work">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Media Gallery - Baba Falbous Christopher">
+    <meta property="og:description" content="View photos and media coverage of Baba Falbous Christopher, MPA Punjab.">
+    <meta property="og:image" content="../assets/images/falbous-og.jpg">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Media Gallery - Baba Falbous Christopher">
+    <meta name="twitter:description" content="Official media gallery of MPA Baba Falbous Christopher.">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="icon" type="image/png" href="../assets/images/logo.png">
+
+    <script src="../js/theme.js" defer></script>
+    <script src="../js/main.js" defer></script>
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header role="banner">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">
+                <img src="../assets/images/logo.png" alt="FC Logo" style="height: 48px; width: auto; margin-right: 12px;">
+                <span>Falbous Christopher</span>
+            </a>
+            <button class="mobile-toggle" aria-label="Toggle Menu"><i class="fas fa-bars"></i></button>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="about.html">Biography</a></li>
+                    <li><a href="parliament.html">Parliamentary Role</a></li>
+                    <li><a href="initiatives.html">Initiatives</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><button id="theme-toggle" class="btn"
+                            style="padding: 4px 8px; background:transparent; color:inherit;"><i
+                                class="fas fa-moon"></i></button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" role="main">
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">Media Gallery</h1>
+                <p class="breadcrumb">Home / Media</p>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container">
+                <!-- Gallery Intro -->
+                <div class="text-center reveal" style="max-width: 700px; margin: 0 auto 40px;">
+                    <p style="color: var(--color-text-muted);">A visual journey through key moments, community engagements, and parliamentary work. Click on any image to view in full size.</p>
+                </div>
+
+                <!-- Category Filters -->
+                <div class="text-center reveal" style="margin-bottom: 40px;">
+                    <button class="btn btn-primary gallery-filter active" data-filter="all" style="margin: 4px;">All</button>
+                    <button class="btn gallery-filter" data-filter="parliament" style="margin: 4px; background: var(--color-bg-white); color: var(--color-text-main); border: 1px solid var(--color-border);">Parliament</button>
+                    <button class="btn gallery-filter" data-filter="community" style="margin: 4px; background: var(--color-bg-white); color: var(--color-text-main); border: 1px solid var(--color-border);">Community</button>
+                    <button class="btn gallery-filter" data-filter="events" style="margin: 4px; background: var(--color-bg-white); color: var(--color-text-main); border: 1px solid var(--color-border);">Events</button>
+                </div>
+
+                <div class="grid gallery-grid" id="galleryGrid" style="grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px;">
+                    <!-- Gallery Item 1 -->
+                    <figure class="gallery-item" data-category="parliament" data-index="0">
+                        <img src="../assets/images/news-1.jpg" alt="Baba Falbous Christopher chairing Human Rights Committee Meeting"
+                            style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s;"
+                            loading="lazy">
+                        <figcaption class="gallery-caption">Human Rights Committee Meeting</figcaption>
+                    </figure>
+                    <!-- Gallery Item 2 -->
+                    <figure class="gallery-item" data-category="community" data-index="1">
+                        <img src="../assets/images/news-2.jpg" alt="Baba Falbous Christopher visiting rural healthcare facility in Lahore"
+                            style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s;"
+                            loading="lazy">
+                        <figcaption class="gallery-caption">Healthcare Facility Visit</figcaption>
+                    </figure>
+                    <!-- Gallery Item 3 -->
+                    <figure class="gallery-item" data-category="events" data-index="2">
+                        <img src="../assets/images/news-3.jpg" alt="Special Education Center inauguration ceremony"
+                            style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s;"
+                            loading="lazy">
+                        <figcaption class="gallery-caption">Education Center Inauguration</figcaption>
+                    </figure>
+                    <!-- Gallery Item 4 -->
+                    <figure class="gallery-item" data-category="parliament" data-index="3">
+                        <img src="../assets/images/falbous-hero.jpg" alt="Official Portrait of Baba Falbous Christopher, MPA Punjab"
+                            style="width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform 0.3s;"
+                            loading="lazy">
+                        <figcaption class="gallery-caption">Official Portrait</figcaption>
+                    </figure>
+                    <!-- Gallery Item 5 -->
+                    <figure class="gallery-item" data-category="parliament" data-index="4">
+                        <img src="../assets/images/news-1.jpg" alt="Punjab Assembly session addressing minority rights"
+                            style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s;"
+                            loading="lazy">
+                        <figcaption class="gallery-caption">Assembly Session</figcaption>
+                    </figure>
+                    <!-- Gallery Item 6 -->
+                    <figure class="gallery-item" data-category="community" data-index="5">
+                        <img src="../assets/images/news-2.jpg" alt="Community outreach program with minority constituents"
+                            style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s;"
+                            loading="lazy">
+                        <figcaption class="gallery-caption">Community Outreach Program</figcaption>
+                    </figure>
+                    <!-- Gallery Item 7 -->
+                    <figure class="gallery-item" data-category="events" data-index="6">
+                        <img src="../assets/images/news-3.jpg" alt="Interfaith harmony event and dialogue session"
+                            style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s;"
+                            loading="lazy">
+                        <figcaption class="gallery-caption">Interfaith Dialogue Event</figcaption>
+                    </figure>
+                    <!-- Gallery Item 8 -->
+                    <figure class="gallery-item" data-category="community" data-index="7">
+                        <img src="../assets/images/news-1.jpg" alt="Welfare distribution program for underserved communities"
+                            style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s;"
+                            loading="lazy">
+                        <figcaption class="gallery-caption">Welfare Distribution</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox -->
+        <div class="lightbox" id="lightbox">
+            <button class="lightbox-close" aria-label="Close lightbox"><i class="fas fa-times"></i></button>
+            <button class="lightbox-nav lightbox-prev" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+            <button class="lightbox-nav lightbox-next" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
+            <div class="lightbox-content">
+                <img src="" alt="" id="lightboxImage">
+                <p class="lightbox-caption" id="lightboxCaption"></p>
+            </div>
+        </div>
+
+        <!-- Gallery Script -->
+        <script>
+            document.addEventListener('DOMContentLoaded', () => {
+                const galleryItems = document.querySelectorAll('.gallery-item');
+                const lightbox = document.getElementById('lightbox');
+                const lightboxImage = document.getElementById('lightboxImage');
+                const lightboxCaption = document.getElementById('lightboxCaption');
+                const closeBtn = document.querySelector('.lightbox-close');
+                const prevBtn = document.querySelector('.lightbox-prev');
+                const nextBtn = document.querySelector('.lightbox-next');
+                const filterBtns = document.querySelectorAll('.gallery-filter');
+
+                let currentIndex = 0;
+                let visibleItems = Array.from(galleryItems);
+
+                // Filter functionality
+                filterBtns.forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        const filter = btn.dataset.filter;
+
+                        filterBtns.forEach(b => {
+                            b.classList.remove('active');
+                            b.style.background = 'var(--color-bg-white)';
+                            b.style.color = 'var(--color-text-main)';
+                        });
+                        btn.classList.add('active');
+                        btn.style.background = 'var(--color-primary)';
+                        btn.style.color = 'white';
+
+                        galleryItems.forEach(item => {
+                            if (filter === 'all' || item.dataset.category === filter) {
+                                item.style.display = 'block';
+                            } else {
+                                item.style.display = 'none';
+                            }
+                        });
+
+                        visibleItems = Array.from(galleryItems).filter(item => item.style.display !== 'none');
+                    });
+                });
+
+                // Open lightbox
+                galleryItems.forEach((item, index) => {
+                    item.addEventListener('click', () => {
+                        currentIndex = visibleItems.indexOf(item);
+                        openLightbox(item);
+                    });
+                });
+
+                function openLightbox(item) {
+                    const img = item.querySelector('img');
+                    const caption = item.querySelector('.gallery-caption');
+                    lightboxImage.src = img.src;
+                    lightboxImage.alt = img.alt;
+                    lightboxCaption.textContent = caption ? caption.textContent : '';
+                    lightbox.classList.add('active');
+                    document.body.style.overflow = 'hidden';
+                }
+
+                function closeLightbox() {
+                    lightbox.classList.remove('active');
+                    document.body.style.overflow = '';
+                }
+
+                function showPrev() {
+                    currentIndex = (currentIndex - 1 + visibleItems.length) % visibleItems.length;
+                    openLightbox(visibleItems[currentIndex]);
+                }
+
+                function showNext() {
+                    currentIndex = (currentIndex + 1) % visibleItems.length;
+                    openLightbox(visibleItems[currentIndex]);
+                }
+
+                closeBtn.addEventListener('click', closeLightbox);
+                prevBtn.addEventListener('click', showPrev);
+                nextBtn.addEventListener('click', showNext);
+
+                lightbox.addEventListener('click', (e) => {
+                    if (e.target === lightbox) closeLightbox();
+                });
+
+                document.addEventListener('keydown', (e) => {
+                    if (!lightbox.classList.contains('active')) return;
+                    if (e.key === 'Escape') closeLightbox();
+                    if (e.key === 'ArrowLeft') showPrev();
+                    if (e.key === 'ArrowRight') showNext();
+                });
+            });
+        </script>
+    </main>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <footer role="contentinfo">
+        <div class="container">
+            <!-- Footer Top - Logo & Social -->
+            <div class="footer-top">
+                <div class="footer-logo">
+                    <img src="../assets/images/logo.png" alt="FC Logo">
+                    <div class="footer-logo-text">
+                        <span class="footer-logo-name">Falbous Christopher</span>
+                        <span class="footer-logo-title">Member Provincial Assembly Punjab</span>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/falbous.christopher" target="_blank" rel="noopener" class="facebook" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="twitter" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="youtube" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <!-- Footer Main Grid -->
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h4>About</h4>
+                    <p>Dedicated to championing minority rights, promoting interfaith harmony, and driving inclusive development across Punjab. Serving the people with integrity and commitment.</p>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Punjab Assembly, Lahore, Pakistan</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:contact@falbouschristopher.com">contact@falbouschristopher.com</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">Biography</a></li>
+                        <li><a href="parliament.html">Parliamentary Role</a></li>
+                        <li><a href="initiatives.html">Initiatives</a></li>
+                        <li><a href="media.html">Media Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="news.html">News & Press</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact Office</a></li>
+                        <li><a href="https://pap.gov.pk" target="_blank" rel="noopener">Punjab Assembly</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Office Hours</h4>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-clock"></i>
+                        <span>Monday - Friday: 9:00 AM - 5:00 PM</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span>Saturday: 10:00 AM - 2:00 PM</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:+924299999999">+92 42 9999 9999</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p>&copy; 2026 Baba Falbous Christopher. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="faq.html">Privacy Policy</a>
+                    <a href="faq.html">Terms of Service</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <p class="footer-credit">Made with <i class="fas fa-heart"></i> in Pakistan</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Navigation (Instagram Style) -->
+    <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
+        <a href="../index.html" aria-label="Home">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </a>
+        <a href="about.html" aria-label="About">
+            <i class="fas fa-user"></i>
+            <span>About</span>
+        </a>
+        <a href="parliament.html" aria-label="Parliament">
+            <i class="fas fa-landmark"></i>
+            <span>Parliament</span>
+        </a>
+        <a href="news.html" aria-label="News">
+            <i class="fas fa-newspaper"></i>
+            <span>News</span>
+        </a>
+        <a href="contact.html" aria-label="Contact">
+            <i class="fas fa-envelope"></i>
+            <span>Contact</span>
+        </a>
+    </nav>
+</body>
+
+</html>

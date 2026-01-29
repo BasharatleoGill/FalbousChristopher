@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - Baba Falbous Christopher | MPA Punjab</title>
+    <meta name="description" content="Frequently asked questions about MPA Baba Falbous Christopher, constituency services, and how to get assistance.">
+    <meta name="keywords" content="FAQ, MPA Punjab Questions, Constituency Services, Contact MPA">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="FAQ - Baba Falbous Christopher">
+    <meta property="og:description" content="Frequently asked questions about constituency services and how to get assistance.">
+    <meta property="og:image" content="../assets/images/falbous-og.jpg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="icon" type="image/png" href="../assets/images/logo.png">
+
+    <script src="../js/theme.js" defer></script>
+    <script src="../js/main.js" defer></script>
+
+    <style>
+        .faq-item {
+            border: 1px solid var(--color-border);
+            border-radius: 8px;
+            margin-bottom: 16px;
+            overflow: hidden;
+            background: var(--color-bg-white);
+        }
+
+        .faq-question {
+            width: 100%;
+            padding: 20px 24px;
+            background: none;
+            border: none;
+            text-align: left;
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--color-text-main);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.3s ease;
+            font-family: var(--font-body);
+        }
+
+        .faq-question:hover {
+            background: rgba(11, 61, 145, 0.05);
+        }
+
+        .faq-question i {
+            transition: transform 0.3s ease;
+            color: var(--color-primary);
+        }
+
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+            padding: 0 24px 20px;
+        }
+
+        .faq-answer p {
+            color: var(--color-text-muted);
+            line-height: 1.8;
+        }
+    </style>
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header role="banner">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">
+                <img src="../assets/images/logo.png" alt="FC Logo" style="height: 48px; width: auto; margin-right: 12px;">
+                <span>Falbous Christopher</span>
+            </a>
+            <button class="mobile-toggle" aria-label="Toggle Menu"><i class="fas fa-bars"></i></button>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="about.html">Biography</a></li>
+                    <li><a href="parliament.html">Parliamentary Role</a></li>
+                    <li><a href="initiatives.html">Initiatives</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><button id="theme-toggle" class="btn" style="padding: 4px 8px; background:transparent; color:inherit;"><i class="fas fa-moon"></i></button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" role="main">
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">Frequently Asked Questions</h1>
+                <p class="breadcrumb">Home / FAQ</p>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container">
+                <div class="grid" style="grid-template-columns: 1fr 2fr; gap: 60px;">
+                    <!-- Sidebar -->
+                    <div class="reveal-left">
+                        <div class="card" style="position: sticky; top: 100px;">
+                            <h3 style="margin-bottom: 20px;">Quick Categories</h3>
+                            <ul style="list-style: none;">
+                                <li style="margin-bottom: 12px;">
+                                    <a href="#general" style="color: var(--color-primary); font-weight: 500; display: flex; align-items: center; gap: 10px;">
+                                        <i class="fas fa-chevron-right" style="font-size: 0.8rem;"></i> General Questions
+                                    </a>
+                                </li>
+                                <li style="margin-bottom: 12px;">
+                                    <a href="#services" style="color: var(--color-primary); font-weight: 500; display: flex; align-items: center; gap: 10px;">
+                                        <i class="fas fa-chevron-right" style="font-size: 0.8rem;"></i> Constituency Services
+                                    </a>
+                                </li>
+                                <li style="margin-bottom: 12px;">
+                                    <a href="#meetings" style="color: var(--color-primary); font-weight: 500; display: flex; align-items: center; gap: 10px;">
+                                        <i class="fas fa-chevron-right" style="font-size: 0.8rem;"></i> Meetings & Events
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#contact-faq" style="color: var(--color-primary); font-weight: 500; display: flex; align-items: center; gap: 10px;">
+                                        <i class="fas fa-chevron-right" style="font-size: 0.8rem;"></i> Contact & Support
+                                    </a>
+                                </li>
+                            </ul>
+                            <hr style="margin: 24px 0; border: none; border-top: 1px solid var(--color-border);">
+                            <p style="color: var(--color-text-muted); font-size: 0.9rem;">Can't find your answer?</p>
+                            <a href="contact.html" class="btn btn-primary" style="width: 100%; margin-top: 12px; text-align: center;">Contact Us</a>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Content -->
+                    <div class="reveal-right">
+                        <!-- General Questions -->
+                        <div id="general" style="margin-bottom: 48px;">
+                            <h2 style="margin-bottom: 24px; display: flex; align-items: center; gap: 12px;">
+                                <span style="background: var(--color-primary); color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1rem;">
+                                    <i class="fas fa-info"></i>
+                                </span>
+                                General Questions
+                            </h2>
+
+                            <div class="faq-item">
+                                <button class="faq-question">
+                                    Who is Baba Falbous Christopher?
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>Baba Falbous Christopher is a Member of the Provincial Assembly (MPA) of Punjab, Pakistan, representing Reserved Seat for Minorities (NM-364). He is affiliated with Pakistan Muslim League (Nawaz) and serves as the Chairperson of the Standing Committee on Human Rights & Minority Affairs. He took oath on February 23, 2024.</p>
+                                </div>
+                            </div>
+
+                            <div class="faq-item">
+                                <button class="faq-question">
+                                    What constituency does he represent?
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>He represents NM-364, which is a Reserved Seat for Minorities in Punjab. This means he advocates for and represents the interests of minority communities across the entire province of Punjab, rather than a specific geographic constituency.</p>
+                                </div>
+                            </div>
+
+                            <div class="faq-item">
+                                <button class="faq-question">
+                                    What committees does he serve on?
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>MPA Falbous Christopher serves on multiple committees:</p>
+                                    <ul style="margin-top: 12px; padding-left: 20px;">
+                                        <li>Standing Committee on Human Rights & Minority Affairs (Chairperson)</li>
+                                        <li>Standing Committee on Health & Population (Member)</li>
+                                        <li>Standing Committee on Special Education (Member)</li>
+                                        <li>Parliamentary Minority Caucus (Member)</li>
+                                        <li>Standing Committee on Consolidation of Holdings (Member)</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Constituency Services -->
+                        <div id="services" style="margin-bottom: 48px;">
+                            <h2 style="margin-bottom: 24px; display: flex; align-items: center; gap: 12px;">
+                                <span style="background: var(--color-accent); color: var(--color-primary-dark); width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1rem;">
+                                    <i class="fas fa-hands-helping"></i>
+                                </span>
+                                Constituency Services
+                            </h2>
+
+                            <div class="faq-item">
+                                <button class="faq-question">
+                                    How can I get help with a government-related issue?
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>You can contact our constituency office through multiple channels:</p>
+                                    <ul style="margin-top: 12px; padding-left: 20px;">
+                                        <li>Phone: 0322-4522220</li>
+                                        <li>Email: contact@falbouschristopher.pk</li>
+                                        <li>Visit: Dak Khana Khas Sundar, Tehsil Raiwind, District Lahore</li>
+                                        <li>Online: Fill out the contact form on our website</li>
+                                    </ul>
+                                    <p style="margin-top: 12px;">Our team will review your issue and guide you on the next steps.</p>
+                                </div>
+                            </div>
+
+                            <div class="faq-item">
+                                <button class="faq-question">
+                                    What types of issues can the MPA help with?
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>The MPA's office can assist with various issues including:</p>
+                                    <ul style="margin-top: 12px; padding-left: 20px;">
+                                        <li>Minority rights violations and discrimination cases</li>
+                                        <li>Government service delivery problems</li>
+                                        <li>Healthcare access issues</li>
+                                        <li>Education-related concerns</li>
+                                        <li>Job quota implementation</li>
+                                        <li>Community development projects</li>
+                                        <li>Interfaith harmony matters</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="faq-item">
+                                <button class="faq-question">
+                                    How do I apply for assistance from development funds?
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>To apply for development fund assistance:</p>
+                                    <ol style="margin-top: 12px; padding-left: 20px;">
+                                        <li>Submit a written application explaining your need</li>
+                                        <li>Include supporting documents (CNIC, proof of residence, etc.)</li>
+                                        <li>Applications can be submitted at the constituency office or via email</li>
+                                        <li>Each application is reviewed based on merit and available funds</li>
+                                    </ol>
+                                    <p style="margin-top: 12px;">Priority is given to healthcare emergencies, education support, and community development projects.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Meetings & Events -->
+                        <div id="meetings" style="margin-bottom: 48px;">
+                            <h2 style="margin-bottom: 24px; display: flex; align-items: center; gap: 12px;">
+                                <span style="background: #047857; color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1rem;">
+                                    <i class="fas fa-calendar-alt"></i>
+                                </span>
+                                Meetings & Events
+                            </h2>
+
+                            <div class="faq-item">
+                                <button class="faq-question">
+                                    How can I request a meeting with the MPA?
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>To request a meeting:</p>
+                                    <ol style="margin-top: 12px; padding-left: 20px;">
+                                        <li>Contact the office via phone or email</li>
+                                        <li>Briefly explain the purpose of your meeting</li>
+                                        <li>Our staff will schedule based on availability</li>
+                                        <li>Urgent matters are prioritized</li>
+                                    </ol>
+                                    <p style="margin-top: 12px;">You can also attend the monthly Community Town Hall held on the last Saturday of every month.</p>
+                                </div>
+                            </div>
+
+                            <div class="faq-item">
+                                <button class="faq-question">
+                                    When and where are Community Town Halls held?
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>Community Town Hall meetings are held on the <strong>last Saturday of every month</strong>. The venue rotates across different areas of the constituency. Announcements about specific locations are made on our social media pages and through local community leaders one week before each event. These meetings are open to all constituents.</p>
+                                </div>
+                            </div>
+
+                            <div class="faq-item">
+                                <button class="faq-question">
+                                    Can I invite the MPA to speak at an event?
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>Yes, you can request MPA Falbous Christopher to speak at community events, educational programs, or other functions. Please submit your request at least 2-3 weeks in advance with details about the event date, time, venue, expected audience, and topic. Requests are considered based on schedule availability and relevance to his work areas.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Contact & Support -->
+                        <div id="contact-faq">
+                            <h2 style="margin-bottom: 24px; display: flex; align-items: center; gap: 12px;">
+                                <span style="background: var(--color-primary); color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1rem;">
+                                    <i class="fas fa-headset"></i>
+                                </span>
+                                Contact & Support
+                            </h2>
+
+                            <div class="faq-item">
+                                <button class="faq-question">
+                                    What are the office hours?
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>Constituency Office Hours:</p>
+                                    <ul style="margin-top: 12px; padding-left: 20px;">
+                                        <li><strong>Monday - Friday:</strong> 9:00 AM - 5:00 PM</li>
+                                        <li><strong>Saturday:</strong> 10:00 AM - 2:00 PM</li>
+                                        <li><strong>Sunday:</strong> Closed</li>
+                                    </ul>
+                                    <p style="margin-top: 12px;">For emergencies, you can reach us via phone during off-hours.</p>
+                                </div>
+                            </div>
+
+                            <div class="faq-item">
+                                <button class="faq-question">
+                                    How long does it take to get a response?
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>Response times vary based on the nature of your inquiry:</p>
+                                    <ul style="margin-top: 12px; padding-left: 20px;">
+                                        <li><strong>General inquiries:</strong> 2-3 business days</li>
+                                        <li><strong>Constituency issues:</strong> 5-7 business days for initial assessment</li>
+                                        <li><strong>Media requests:</strong> 1-2 business days</li>
+                                        <li><strong>Urgent matters:</strong> We try to respond within 24 hours</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="faq-item">
+                                <button class="faq-question">
+                                    How can I follow updates and news?
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                                <div class="faq-answer">
+                                    <p>Stay connected through multiple channels:</p>
+                                    <ul style="margin-top: 12px; padding-left: 20px;">
+                                        <li>Follow our official Facebook page</li>
+                                        <li>Subscribe to our newsletter on this website</li>
+                                        <li>Check the News section regularly</li>
+                                        <li>Follow @FalbousChristopher on Twitter</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Still Have Questions -->
+        <section class="section-padding" style="background-color: #f8fbff;">
+            <div class="container text-center reveal">
+                <h2 style="margin-bottom: 16px;">Still Have Questions?</h2>
+                <p style="color: var(--color-text-muted); max-width: 600px; margin: 0 auto 32px;">
+                    Our team is here to help. Reach out to us and we'll get back to you as soon as possible.
+                </p>
+                <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+                    <a href="contact.html" class="btn btn-primary"><i class="fas fa-envelope" style="margin-right: 8px;"></i>Contact Form</a>
+                    <a href="tel:03224522220" class="btn" style="background: var(--color-bg-white); color: var(--color-primary); border: 2px solid var(--color-primary);"><i class="fas fa-phone" style="margin-right: 8px;"></i>0322-4522220</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <footer role="contentinfo">
+        <div class="container">
+            <!-- Footer Top - Logo & Social -->
+            <div class="footer-top">
+                <div class="footer-logo">
+                    <img src="../assets/images/logo.png" alt="FC Logo">
+                    <div class="footer-logo-text">
+                        <span class="footer-logo-name">Falbous Christopher</span>
+                        <span class="footer-logo-title">Member Provincial Assembly Punjab</span>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/falbous.christopher" target="_blank" rel="noopener" class="facebook" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="twitter" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="youtube" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <!-- Footer Main Grid -->
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h4>About</h4>
+                    <p>Dedicated to championing minority rights, promoting interfaith harmony, and driving inclusive development across Punjab. Serving the people with integrity and commitment.</p>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Punjab Assembly, Lahore, Pakistan</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:contact@falbouschristopher.com">contact@falbouschristopher.com</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">Biography</a></li>
+                        <li><a href="parliament.html">Parliamentary Role</a></li>
+                        <li><a href="initiatives.html">Initiatives</a></li>
+                        <li><a href="media.html">Media Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="news.html">News & Press</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact Office</a></li>
+                        <li><a href="https://pap.gov.pk" target="_blank" rel="noopener">Punjab Assembly</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Office Hours</h4>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-clock"></i>
+                        <span>Monday - Friday: 9:00 AM - 5:00 PM</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span>Saturday: 10:00 AM - 2:00 PM</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:+924299999999">+92 42 9999 9999</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p>&copy; 2026 Baba Falbous Christopher. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="faq.html">Privacy Policy</a>
+                    <a href="faq.html">Terms of Service</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <p class="footer-credit">Made with <i class="fas fa-heart"></i> in Pakistan</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Navigation (Instagram Style) -->
+    <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
+        <a href="../index.html" aria-label="Home">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </a>
+        <a href="about.html" aria-label="About">
+            <i class="fas fa-user"></i>
+            <span>About</span>
+        </a>
+        <a href="parliament.html" aria-label="Parliament">
+            <i class="fas fa-landmark"></i>
+            <span>Parliament</span>
+        </a>
+        <a href="news.html" aria-label="News">
+            <i class="fas fa-newspaper"></i>
+            <span>News</span>
+        </a>
+        <a href="contact.html" aria-label="Contact">
+            <i class="fas fa-envelope"></i>
+            <span>Contact</span>
+        </a>
+    </nav>
+
+    <script>
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(button => {
+            button.addEventListener('click', () => {
+                const faqItem = button.parentElement;
+                const isActive = faqItem.classList.contains('active');
+
+                // Close all other FAQ items
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    item.classList.remove('active');
+                });
+
+                // Toggle current item
+                if (!isActive) {
+                    faqItem.classList.add('active');
+                }
+            });
+        });
+
+        // Open first FAQ item by default
+        document.querySelector('.faq-item')?.classList.add('active');
+    </script>
+</body>
+
+</html>
